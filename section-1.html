@@ -241,7 +241,7 @@ ul.task-list li input[type="checkbox"] {
 </li>
 <li><strong>CoARA (<a href="https://zenodo.org/records/13480728">Coalition of Advancing Research Assessment</a>)</strong> – builds on DORA and other initiatives to recognise diverse outputs and practices.<br>
 </li>
-<li><strong><a href="https://barcelona-declaration.org/downloads/BarcelonaDeclaration.pdf">Barcelona Declaration on Open Research Information</a></strong> – recommends that openness be the default for research information.</li>
+<li><a href="https://barcelona-declaration.org/downloads/BarcelonaDeclaration.pdf"><strong>Barcelona Declaration on Open Research Information</strong></a> – recommends that openness be the default for research information.</li>
 </ul>
 </section>
 <section id="where-might-you-see-metrics-used" class="level3">
@@ -368,7 +368,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp('/' + window.location.host + '/');
+      var filterRegex = new RegExp("https:\/\/IMLahart\.github\.io\/wlv-responsible-metrics\/");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
