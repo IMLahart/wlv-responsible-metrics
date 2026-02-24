@@ -1,0 +1,7 @@
+---
+title: "About"
+---
+
+## Attribution
+
+This site is adapted from the “Responsible Research Metrics Self-Study Module” created by the University of Southampton Library, shared under a CC BY licence. Content has been modified for the University of Wolverhampton context.
